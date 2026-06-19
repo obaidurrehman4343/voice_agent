@@ -1,0 +1,31 @@
+ollama:
+  endpoint: "http://localhost:11434/v1/chat/completions"
+  model: "qwen3-coder:480b-cloud"
+  OPENROUTER_MODEL: "qwen/qwen-2.5-7b-instruct"
+  temperature: 0.1
+  max_tokens: 200
+  timeout: 120
+
+chroma:
+  persist_directory: "./chroma_db"
+  collection_name: "knowledge_base"
+  embedding_model: "nomic-embed-text"
+
+retrieval:
+  vector_top_k: 3
+  similarity_threshold: 0.4
+  use_hybrid: true
+
+speech:
+  whisper_model: "tiny"
+  language: "en"
+
+tts:
+  voice: "en-US-JennyNeural"
+  rate: "+0%"
+
+database:
+  path: "database/data/knowledge.db"
+
+session:
+  memory_turns: 5

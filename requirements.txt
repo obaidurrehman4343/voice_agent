@@ -1,0 +1,26 @@
+# requirements.txt
+# CHANGED: sentence-transformers REMOVED (HuggingFace tha)
+#          chromadb version updated
+
+# Core
+chromadb>=0.5.0
+requests>=2.28.0
+
+# Speech
+faster-whisper
+SpeechRecognition
+pyaudio
+edge-tts
+
+# Agent
+langgraph>=0.1.0
+langchain-core>=0.1.0
+
+# Web search
+duckduckgo-search>=3.9.0
+
+# Config
+pyyaml>=6.0
+python-dotenv
+# DB
+# sqlite3 — Python built-in, no install needed
